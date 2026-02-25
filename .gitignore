@@ -1,0 +1,59 @@
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+kaggle.json
+
+# ── Model checkpoints & training outputs ──────────────────────────────────────
+/outputs/
+/runs/
+/wandb/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# ── HuggingFace / Unsloth cache ───────────────────────────────────────────────
+/.cache/
+/hub/
+
+# ── Dataset files ─────────────────────────────────────────────────────────────
+/data_crawler/data/
+/data_crawler/images/
+/data/
+/images/
+*.json.gz
+
+# ── Jupyter Notebook ──────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ── Python bytecode & packaging ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+/dist/
+/build/
+*.egg
+/.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+/.venv/
+/venv/
+/env/
+/ENV/
+/.conda/
+
+# ── OS & editor artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+/.idea/
+/.vscode/
+*.code-workspace
+
+# ── Logs & profiling ──────────────────────────────────────────────────────────
+*.log
+*.log.*
+events.out.tfevents.*
